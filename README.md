@@ -1,2 +1,2 @@
 # Web-Development
-One heads-up: practical-5-event-website/index.html still references images/event-banner.png, but the images folder is gone now — add an image there yourself (or delete that &lt;img> line) before you upload/publish it, or the image will show broken.
+Web Development Laboratory practicals for course RU-100-01-00002-V2 (HTML, CSS, JavaScript). Contains 5 unit-wise projects: a travel information webpage, an online event registration form, a responsive CSS course page with Flexbox and media queries, an interactive JavaScript calculator, and a college event website deployed live via GitHub Pages.
